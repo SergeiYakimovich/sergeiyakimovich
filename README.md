@@ -21,10 +21,10 @@
     
 <h3 align="left">Languages and Tools:</h3>
 <ul>
-      <li>Java, Spring Framework</li>
-      <li>SQL, Postgres</li>
-      <li>RabbitMQ, Tibco, Kafka</li>
+      <li>Java, Kotlin, Spring Framework</li>
+      <li>SQL, Postgres, ClickHouse</li>
+      <li>Kafka, RabbitMQ, Tibco</li>
       <li>HTTP, REST, GraphQL</li>
       <li>HTML, CSS</li>
-      <li>Git, Docker, Swagger, Liquibase and many other skills...</li>
+      <li>Git, Docker, Swagger, Liquibase, FlyWay and many other skills...</li>
 </ul>
