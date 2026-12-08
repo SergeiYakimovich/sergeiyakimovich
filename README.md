@@ -23,7 +23,7 @@
 <ul>
       <li>Java, Kotlin, Spring Framework</li>
       <li>SQL, Postgres, ClickHouse</li>
-      <li>Kafka, RabbitMQ, Tibco</li>
+      <li>Kafka, RabbitMQ</li>
       <li>HTTP, REST, GraphQL</li>
       <li>HTML, CSS</li>
       <li>Git, Docker, Swagger, Liquibase, FlyWay and many other skills...</li>
